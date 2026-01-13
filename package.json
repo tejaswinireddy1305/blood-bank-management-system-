@@ -1,0 +1,10 @@
+ {
+   "name": "bbms-mern-project",
+   "private": true,
+   "version": "0.1.0",
+   "description": "Blood Bank Management System - MERN scaffold",
+   "scripts": {
+     "start": "echo Use server and client package.json scripts",
+     "postinstall": "echo Install deps in server and client separately"
+   }
+ }
